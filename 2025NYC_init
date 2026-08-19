@@ -1,0 +1,901 @@
+campaignTrail_temp.election_json = [
+    {
+        "model": "campaign_trail.election",
+        "pk": 20,
+        "fields": {
+            "year": 2026,
+            "summary": "<p>Well, it seems Eric Adam's time as Mayor is done. After dropping out of the primaries and then insurgent, Democratic socialist underdog Zohran Mamdani won the democratic nomination, this whole election has been thrown into chaos. It's a three way race but the winner is obvious. All that matters is if there will be yet another upset like in the Primaries.</p>\nZohran Mamdani is trying his best to grow the Democratic Socialist Movement alive and thriving in NYC</p>\n\nAndrew Cuomo needs to run a masterful campaign to try and make up for his primary loss.</p>\n\nCurtis Sliwa has basically no chance to win but if he manages to utilize the 3 way race it could theoretically push him over the top",
+            "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Demonstrators_in_No_Kings_Parade_17.jpg/1920px-Demonstrators_in_No_Kings_Parade_17.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "winning_electoral_vote_number": 0,
+            "advisor_url": "https://www.jetsimon.com/public/static/images/bannon-mook-2016.jpg",
+            "recommended_reading": "<h4 style=\"margin-top: 0.5em;\">Articles</h4>FiveThirtyEight - <a href=\"http://projects.fivethirtyeight.com/2016-swing-the-election/\" target=\"_blank\"> What Would It Take To Turn Blue States Red?</a></br><a href=\"http://thehill.com/blogs/ballot-box/presidential-races/274317-anti-trump-forces-point-to-losing-match-ups-with-clinton\">Anti-Trump forces seize on grim polls for Clinton match-up</a></br><a href=\"http://www.slate.com/blogs/the_slatest/2016/02/24/donald_trump_could_beat_hillary_clinton_in_the_general.html\">Think Hillary Clinton Will Crush Donald Trump in the General Election? Don’t Be So Sure.</a></br><a href=\"http://www.slate.com/blogs/the_slatest/2016/03/01/hillary_clinton_plots_her_general_election_trump_strategy.html\">How Team Clinton Is Planning to Defeat Trump</a></br><a href=\"http://www.vox.com/2016/2/10/10961324/donald-trump-win-november\">Here's Donald Trump's Best Strategy for Winning the White House</a><h4>Books</h4>\nHillary Clinton - <a href=\"http://www.amazon.com/exec/obidos/ASIN/1476751471/amhius20-20\" target=\"_blank\">Hard Choices</a></br>\nHillary Clinton - <a href=\"http://www.amazon.com/exec/obidos/ASIN/0743222253/amhius20-20\" target=\"_blank\">Living History</a></br>\nDonald Trump - <a href=\"http://www.amazon.com/exec/obidos/ASIN/1501137964/amhius20-20\" target=\"_blank\">Crippled America: How to Make America Great Again</a></br>\nDonald Trump - <a href=\"http://www.amazon.com/exec/obidos/ASIN/0399594493/amhius20-20\" target=\"_blank\">The Art of the Deal</a></br>\nGary Johnson - <a href=\"http://www.amazon.com/exec/obidos/ASIN/B008PXW0C0/amhius20-20\" target=\"_blank\">Seven Principles of Good Government</a>",
+            "has_visits": 1,
+            "no_electoral_majority_image": "https://www.jetsimon.com/public/static/images/2012-no-majority.jpg",
+            "creator": "Dan Bryan",
+            "display_year": "2025 NYC Mayoral",
+            "recommended_reading_enabled": true,
+            "site_description": "<p>Well, it seems Eric Adam's time as Mayor is done. After dropping out of the primaries and then insurgent, Democratic socialist underdog Zohran Mamdani won the democratic nomination, this whole election has been thrown into chaos. It's a three way race but the winner is obvious. All that matters is if there will be yet another upset like in the Primaries.</p>\nZohran Mamdani is trying his best to grow the Democratic Socialist Movement alive and thriving in NYC</p>\n\nAndrew Cuomo needs to run a masterful campaign to try and make up for his primary loss.</p>\n\nCurtis Sliwa has basically no chance to win but if he manages to utilize the 3 way race it could theoretically push him over the top"
+        }
+    }
+];
+
+campaignTrail_temp.temp_election_list = [
+    {
+        "id": 20,
+        "year": 2026,
+        "is_premium": 0,
+        "display_year": "2025 NYC Mayoral"
+    }
+];
+
+RecReading = true;
+
+campaignTrail_temp.credits = "Dan Bryan";
+
+campaignTrail_temp.global_parameter_json = [
+    {
+        "model": "campaign_trail.global_parameter",
+        "pk": 1,
+        "fields": {
+            "vote_variable": 1.125,
+            "max_swing": 0.12,
+            "start_point": 0.94,
+            "candidate_issue_weight": 10,
+            "running_mate_issue_weight": 3,
+            "issue_stance_1_max": -0.71,
+            "issue_stance_2_max": -0.3,
+            "issue_stance_3_max": -0.125,
+            "issue_stance_4_max": 0.125,
+            "issue_stance_5_max": 0.3,
+            "issue_stance_6_max": 0.71,
+            "global_variance": 0.01,
+            "state_variance": 0.005,
+            "question_count": 25,
+            "default_map_color_hex": "#C9C9C9",
+            "no_state_map_color_hex": "#999999"
+        }
+    }
+];
+
+campaignTrail_temp.candidate_json = [
+    {
+        "model": "campaign_trail.candidate",
+        "pk": 200,
+        "fields": {
+            "first_name": "Zohran ",
+            "last_name": "Mamdani",
+            "election": 20,
+            "party": "Democratic",
+            "state": "Queens",
+            "priority": 1,
+            "description": "<p>Zohran Mamdani has had a rocky start to his Mayoral campaign. He started with barely 1% in polls yet has pulled off the upset of the century in the Democratic Primaries. He has been a member of the New York State assembly and finally, as we all know now, won the Democratic Primary for Mayor.</p>\nAndrew Cuomo, his main opponent, has now decided to run as an Independent and split the vote between Mamdani, Himself and Sliwa. Mamdani is polling well but anything can happen in an election as chaotic as this one.",
+            "color_hex": "#2cb9dd",
+            "secondary_color_hex": "#9eecff",
+            "is_active": 1,
+            "image_url": "https://file.garden/ajctXfqJL0tJxyhI/NYC%202025/Zohran-Mamdani-Democratic-nominee-New-York-City-mayor-campaigning-April-2025.webp",
+            "electoral_victory_message": "<h3>Congratulations! You have won the 2016 election.</h3><p>In spite of a hard-fought challenge from Hillary Clinton, you have shocked the world with your election victory.</p><p>On the political front, you have the bully pulpit in your favor, but support in Congress in uncertain. Will you govern as a more traditional conservative, or will you make a break from orthodoxy?</p>",
+            "electoral_loss_message": "<h3>Sorry! You have lost the 2016 election.</h3><p>Many of your supporters are despondent that you have faltered to the likes of Hillary Clinton. Republicans in general believe this was a very winnable election, and are enraged that you came in to blow it. Luckily, there are any number of ways for you to take advantage of your newfound exposure. One rumor even has you founding a television station to profit from the aggrieved sensibilities of your followers. The future is in your hands.</p>",
+            "no_electoral_majority_message": "<h3>Wow! You have pulled out 2016 election.</h3><p>No candidate secured a majority in the Electoral College. However, the Republicans won a majority in Congress and will elevate you to the Presidency. Time will tell how things go in that regard. Any mutual affection between you and Congress is predicted to be short-lived, but you've pulled off a number of surprises to get this far.</p>",
+            "description_as_running_mate": "'",
+            "candidate_score": 1,
+            "running_mate": false
+        }
+    },
+    {
+        "model": "campaign_trail.candidate",
+        "pk": 201,
+        "fields": {
+            "first_name": "Andrew",
+            "last_name": "Cuomo",
+            "election": 20,
+            "party": "Democrat/Independent",
+            "state": "Queens",
+            "priority": 2,
+            "description": "<p>Andrew...you really fumbled the ball didn't you? How could you lose the nomination? Whatever, it isn't time to cry, you want to become mayor and you will fight like hell for it. Being an Independent isn't going to be easy. Not at all. So you need to prepare to run an amazing campaign. Otherwise you can kiss your political career goodbye",
+            "color_hex": "#a3a3a3",
+            "secondary_color_hex": "#e6e6e6",
+            "is_active": 1,
+            "image_url": "https://imgs.search.brave.com/-DZS9gRoGDNH6-EDhFzwLlyqBGuPl_kZz3ZZrTBUeLQ/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tLm1l/ZGlhLWFtYXpvbi5j/b20vaW1hZ2VzL00v/TVY1Qll6RXdaR1l5/T1dJdFpUZzRaQzAw/TVRVNUxXRTBObU10/T1RGaE1EaGhOamxs/T1RNMFhrRXlYa0Zx/Y0djQC5qcGc",
+            "electoral_victory_message": "<h3>Congratulations! You have won the 2016 election.</h3><p>In spite of a hard-fought challenge from Donald Trump, you have become the first woman elected to serve as President.</p><p>On the political front, it is unclear how much of your agenda you will be able to push forward with the current Congress. Hopefully your victory has helped Democrats further down the ballot. Start packing and prepare to move back into the White House!</p>",
+            "electoral_loss_message": "<h3>Sorry! You have lost the 2016 election.</h3><p>Many of your supporters are despondent that you have faltered to the likes of Donald Trump. Many in the left wing of the party are furious that you pushed their candidate aside, only to lose. Time will tell how Trump operates as President. As for you, a long and sometimes ambiguous political career seems to be coming to its end.</p>",
+            "no_electoral_majority_message": "<h3>Sorry! You have lost the 2016 election.</h3><p>No candidate secured a majority in the Electoral College. However, the Republicans won a majority in Congress and will elevate Trump to the Presidency. Time will tell how things go in that regard. As for you, a long and sometimes ambiguous political career seems to be coming to its end.</p>",
+            "description_as_running_mate": "'",
+            "candidate_score": 1,
+            "running_mate": false
+        }
+    },
+    {
+        "model": "campaign_trail.candidate",
+        "pk": 202,
+        "fields": {
+            "first_name": "Curtis",
+            "last_name": "Sliwa",
+            "election": 20,
+            "party": "Republican",
+            "state": "Brooklyn",
+            "priority": 3,
+            "description": "Well who wouldda guessed. Maybe your chances aren't completely gone. With it now being a three-way race you might actually have a slim chance of entering the governor's mansion. It isn't nearly close to a big chance but it is a chance nonetheless. You will need to run a very very good campaign however.",
+            "color_hex": "#b60e0e",
+            "secondary_color_hex": "#ffc2c2",
+            "is_active": 1,
+            "image_url": "https://imgs.search.brave.com/NPkwe9u9oHkPjOn8LqCrfyeGQR2gNUtt_p3cl7_lfpY/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9zdGF0/aWMudGltZS5jb20v/djMvYXNzZXRzL2Js/dGVhNjA5Mzg1OWFm/NjE4M2IvYmx0MjBh/YmU0YjU0MTZhZjZl/OC82OTk4Y2JhNWQz/MmU5Mzc4NTdjZDc4/OGYvV2h5LVNsaXdh/LVN0YXllZC1pbi1U/aGUtUmFjZS0xLmpw/Zz9icmFuY2g9cHJv/ZHVjdGlvbiZ3aWR0/aD0zODQwJnF1YWxp/dHk9NzUmYXV0bz13/ZWJwJmNyb3A9NDo1",
+            "electoral_victory_message": "'",
+            "electoral_loss_message": "'",
+            "no_electoral_majority_message": "'",
+            "description_as_running_mate": "'",
+            "candidate_score": 1,
+            "running_mate": false
+        }
+    },
+    {
+        "model": "campaign_trail.candidate",
+        "pk": 204,
+        "fields": {
+            "first_name": "New York",
+            "last_name": "Democrats",
+            "election": 20,
+            "party": "Democrats",
+            "state": "New York",
+            "priority": 5,
+            "description": "'",
+            "color_hex": "#00a2ff",
+            "secondary_color_hex": "#a0d1ff",
+            "is_active": 0,
+            "image_url": "https://imgs.search.brave.com/VMtq2hnHuU8NknIkchJwCaOjVHsKVSDcUd6Uxgiqqfw/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9iYWxs/b3RwZWRpYS5zMy5h/bWF6b25hd3MuY29t/L2ltYWdlcy90aHVt/Yi81LzUzL05ld19Z/b3JrX0RlbW9jcmF0/aWNfUGFydHkuanBn/LzIyNXB4LU5ld19Z/b3JrX0RlbW9jcmF0/aWNfUGFydHkuanBn",
+            "electoral_victory_message": "'",
+            "electoral_loss_message": "'",
+            "no_electoral_majority_message": "'",
+            "description_as_running_mate": "",
+            "candidate_score": 0,
+            "running_mate": true
+        }
+    },
+    {
+        "model": "campaign_trail.candidate",
+        "pk": 209,
+        "fields": {
+            "first_name": "Independent",
+            "last_name": "Campaign",
+            "election": 20,
+            "party": "Unaffiliated",
+            "state": "NYC",
+            "priority": 9,
+            "description": "'",
+            "color_hex": "#a3a3a3",
+            "secondary_color_hex": "#d0d9e4",
+            "is_active": 0,
+            "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Andrew_Cuomo_for_Mayor_2025.svg/250px-Andrew_Cuomo_for_Mayor_2025.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+            "electoral_victory_message": "'",
+            "electoral_loss_message": "'",
+            "no_electoral_majority_message": "'",
+            "description_as_running_mate": "",
+            "candidate_score": 0,
+            "running_mate": true
+        }
+    },
+    {
+        "model": "campaign_trail.candidate",
+        "pk": 214,
+        "fields": {
+            "first_name": "The",
+            "last_name": "Republicans",
+            "election": 20,
+            "party": "National Republicans",
+            "state": "America",
+            "priority": 14,
+            "description": "'",
+            "color_hex": "#ff1900",
+            "secondary_color_hex": "#ffc0c0",
+            "is_active": 0,
+            "image_url": "https://imgs.search.brave.com/7ZXBaugGvEZ8TXggMdZv87SN1Vtm37Hf8dHlwrmcIcM/rs:fit:500:0:0:0/g:ce/aHR0cHM6Ly91cGxv/YWQud2lraW1lZGlh/Lm9yZy93aWtpcGVk/aWEvZW4vdGh1bWIv/MS8xMS9NYW5oYXR0/YW5fUmVwdWJsaWNh/bl9QYXJ0eV9Mb2dv/LnBuZy81MTJweC1N/YW5oYXR0YW5fUmVw/dWJsaWNhbl9QYXJ0/eV9Mb2dvLnBuZw",
+            "electoral_victory_message": "'",
+            "electoral_loss_message": "'",
+            "no_electoral_majority_message": "'",
+            "description_as_running_mate": "'",
+            "candidate_score": 0,
+            "running_mate": true
+        }
+    },
+    {
+        "model": "campaign_trail.candidate",
+        "pk": 203,
+        "fields": {
+            "first_name": "Eric",
+            "last_name": "Adams",
+            "election": 20,
+            "party": "Independent",
+            "state": "Brooklyn",
+            "priority": 4,
+            "description": "'",
+            "color_hex": "#941c8e",
+            "secondary_color_hex": "#ffc0ef",
+            "is_active": 0,
+            "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Eric_Adams_at_City_Hall_2023_%283x4_cropped%29.jpg/960px-Eric_Adams_at_City_Hall_2023_%283x4_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "electoral_victory_message": "Somehow Eric Adams has won re-election as an independent. I'm not writing a victory message",
+            "electoral_loss_message": "'",
+            "no_electoral_majority_message": "'",
+            "description_as_running_mate": "'",
+            "candidate_score": 0,
+            "running_mate": false
+        }
+    }
+];
+
+campaignTrail_temp.running_mate_json = [
+    {
+        "model": "campaign_trail.running_mate",
+        "pk": 160,
+        "fields": {
+            "candidate": 202,
+            "running_mate": 214
+        }
+    },
+    {
+        "model": "campaign_trail.running_mate",
+        "pk": 155,
+        "fields": {
+            "candidate": 201,
+            "running_mate": 209
+        }
+    },
+    {
+        "model": "campaign_trail.running_mate",
+        "pk": 150,
+        "fields": {
+            "candidate": 200,
+            "running_mate": 204
+        }
+    }
+];
+
+campaignTrail_temp.opponents_default_json = [
+    {
+        "election": 20,
+        "candidates": [
+            200,
+            201,
+            202,
+            203
+        ]
+    }
+];
+
+campaignTrail_temp.opponents_weighted_json = [
+    {
+        "election": 20,
+        "candidates": [
+            200,
+            201,
+            202,
+            203
+        ]
+    }
+];
+
+campaignTrail_temp.modBoxTheme = {
+    "header_color": "#00aaff",
+    "header_text_color": "#ffe11f",
+    "description_background_color": "#ffffff",
+    "description_text_color": "#111827",
+    "main_color": "#ff7300",
+    "secondary_color": "#ebda24",
+    "ui_text_color": "#ffffff",
+    "site_title": "",
+    "site_image_url": ""
+};
+
+jet_data = {
+    "headerColor": "#e0d910",
+    "headerTextColor": "#00b9d1",
+    "windowColor": "#f1ffbd",
+    "containerColor": "#ffffff",
+    "innerWindowColor": "#17bcde",
+    "innerWindowTextColor": "#000000",
+    "descriptionWindowColor": "#f8f8f8",
+    "descriptionWindowTextColor": "#000000",
+    "startButtonColor": "#e8e8e8",
+    "bannerImageUrl": "https://imgs.search.brave.com/Us8iVF4Bqf18QOZ8nwxWU2hchwsq64TTyw5tvvy2hIk/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9zdGF0/aWMwMS5ueXQuY29t/L2ltYWdlcy8yMDI1/LzA4LzE4L211bHRp/bWVkaWEvMjAyNS1w/b2xsaW5nLWF2ZXJh/Z2VzLW55Yy1tYXlv/cmFsLWVsZWN0aW9u/LXBvbGxzLTIwMjUv/MjAyNS1wb2xsaW5n/LWF2ZXJhZ2VzLW55/Yy1tYXlvcmFsLWVs/ZWN0aW9uLXBvbGxz/LTIwMjUtYXJ0aWNs/ZUxhcmdlLXYyLmpw/Zw",
+    "backgroundImageUrl": "https://imgs.search.brave.com/sqRzhMipppXdmQJnASH04bJXn6Drk7eDKoddi7JBKGA/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly90My5m/dGNkbi5uZXQvanBn/LzE4LzI1Lzc1Lzk4/LzM2MF9GXzE4MjU3/NTk4NTNfN0F0NHR3/ZHppa1RJSUtZbUEx/MUk0b3VYZTJGdFFT/eHQuanBn",
+    "gameTitle": "THE CAMPAIGN TRAIL",
+    "customQuote": "",
+    "quoteTextColor": "#ffffff",
+    "endingTextColor": "#000000",
+    "modBoxTheme": {
+        "header_color": "#00aaff",
+        "header_text_color": "#ffe11f",
+        "description_background_color": "#ffffff",
+        "description_text_color": "#111827",
+        "main_color": "#ff7300",
+        "secondary_color": "#ebda24",
+        "ui_text_color": "#ffffff",
+        "site_title": "",
+        "site_image_url": ""
+    }
+};
+
+//#startcode
+function applyTheme(theme) {
+    const gameHeader = document.querySelector(".game_header");
+    if (gameHeader && theme.coloring_title) {
+        gameHeader.style.backgroundColor = theme.coloring_title;
+    }
+
+    const gameWindow = document.getElementById("game_window");
+    if (gameWindow && theme.coloring_window) {
+        gameWindow.style.backgroundColor = theme.coloring_window;
+    }
+
+    const container = document.querySelector(".container");
+    if (container && theme.coloring_container) {
+        container.style.backgroundColor = theme.coloring_container;
+    }
+
+    const headerImg = document.getElementById("header");
+    if (headerImg && theme.header_image) {
+        headerImg.src = theme.header_image;
+    }
+
+    if (theme.body_background) {
+        document.body.style.backgroundImage = `url("${theme.body_background}")`;
+        document.body.style.backgroundSize = "cover";
+        document.body.style.backgroundAttachment = "fixed";
+    }
+
+    const style = document.createElement("style");
+    style.textContent = `
+      #results_container { color: #000000; }
+      #wittyquote { color: #ffffff; }
+      .game_header h2 { color: #00b9d1; }
+      .inner_window_w_desc { background-color: #17bcde !important; color: #000000; }
+      .inner_window_front, .person_description_window, .election_description_window, .description_window_small { background-color: #f8f8f8 !important; color: #000000; }
+      .campaign_trail_start_emphasis { background-color: #e8e8e8 !important; }
+    `;
+    document.head.appendChild(style);
+}
+
+
+
+const theme = nct_stuff.themes[nct_stuff.selectedTheme];
+
+// define / override theme values
+theme.coloring_title     = "#e0d910";
+theme.coloring_window    = "#f1ffbd";
+theme.coloring_container = "#ffffff";
+theme.header_image = "https://imgs.search.brave.com/Us8iVF4Bqf18QOZ8nwxWU2hchwsq64TTyw5tvvy2hIk/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9zdGF0/aWMwMS5ueXQuY29t/L2ltYWdlcy8yMDI1/LzA4LzE4L211bHRp/bWVkaWEvMjAyNS1w/b2xsaW5nLWF2ZXJh/Z2VzLW55Yy1tYXlv/cmFsLWVsZWN0aW9u/LXBvbGxzLTIwMjUv/MjAyNS1wb2xsaW5n/LWF2ZXJhZ2VzLW55/Yy1tYXlvcmFsLWVs/ZWN0aW9uLXBvbGxz/LTIwMjUtYXJ0aWNs/ZUxhcmdlLXYyLmpw/Zw";
+theme.body_background = "https://imgs.search.brave.com/sqRzhMipppXdmQJnASH04bJXn6Drk7eDKoddi7JBKGA/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly90My5m/dGNkbi5uZXQvanBn/LzE4LzI1Lzc1Lzk4/LzM2MF9GXzE4MjU3/NTk4NTNfN0F0NHR3/ZHppa1RJSUtZbUEx/MUk0b3VYZTJGdFFT/eHQuanBn";
+
+applyTheme(theme);
+//#endcode
+// The polling graph feature
+(function() {
+    if (window.pollgraph) return;
+
+    const POLL = window.pollgraph = {
+        metric: 'pv',
+        showThirdParties: false,
+        _candCache: {},
+
+        init() {
+            campaignTrail_temp.poll_history = [];
+
+            const hookFn = (origFn, callback, resetStyles) => {
+                if (!origFn) return null;
+                return function() {
+                    let ret = origFn.apply(this, arguments);
+                    if (resetStyles) {
+                        let gw = document.getElementById("game_window");
+                        if (gw) {
+                            gw.style.height = "";
+                            gw.style.overflowY = "";
+                        }
+                    }
+                    if (callback) callback();
+                    return ret;
+                };
+            };
+
+            window.questionHTML = hookFn(window.questionHTML, () => POLL.record(false), false);
+            window.overallResultsHtml = hookFn(window.overallResultsHtml, () => POLL.record(true), true);
+
+            const hooks = ["finalMapScreenHtml", "stateResultsHtml", "furtherReadingHtml"];
+            for (let i = 0; i < hooks.length; i++) {
+                window[hooks[i]] = hookFn(window[hooks[i]], null, true);
+            }
+
+            window.overallDetailsHtml = hookFn(window.overallDetailsHtml, () => setTimeout(POLL.injectInline, 10), false);
+        },
+
+        getCandMeta(pk) {
+            if (POLL._candCache[pk]) return POLL._candCache[pk];
+            let cands = campaignTrail_temp.candidate_json;
+            for (let i = 0; i < cands.length; i++) {
+                if (cands[i].pk == pk) {
+                    let f = cands[i].fields;
+                    return POLL._candCache[pk] = { name: f.last_name, color: f.color_hex };
+                }
+            }
+            return POLL._candCache[pk] = { name: "Other", color: "#888" };
+        },
+
+        record(isFinal) {
+            const ct = campaignTrail_temp;
+            let label = isFinal ? "Final" : "Q" + (ct.question_number + 1);
+            let history = ct.poll_history;
+            if (history.length === 0) POLL._candCache = {};
+
+            let existingIdx = history.findIndex(x => x.label === label);
+            let turnData = {};
+
+            if (isFinal && ct.final_overall_results) {
+                let totalPV = 0;
+                const res = ct.final_overall_results;
+                for (let i = 0; i < res.length; i++) totalPV += (res[i].popular_votes || 0);
+                for (let i = 0; i < res.length; i++) {
+                    let c = res[i];
+                    let pv = totalPV > 0 ? (c.popular_votes / totalPV) * 100 : 0;
+                    if (pv >= 0.1) turnData[c.candidate] = { pv, ev: c.electoral_votes || 0 };
+                }
+            } else if (!isFinal && window.nn2) {
+                for (let i = 0; i < window.nn2.length; i++) {
+                    let c = window.nn2[i];
+                    if (c.pvp * 100 >= 0.1) turnData[c.pk] = { pv: c.pvp * 100, ev: c.evvs || 0 };
+                }
+            } else {
+                return;
+            }
+
+            let entry = { label, data: turnData };
+            if (existingIdx >= 0) history[existingIdx] = entry;
+            else history.push(entry);
+        },
+
+        switchMetric(m) {
+            POLL.metric = m;
+            let radios = document.querySelectorAll('input[name="pollMetricInline"], input[name="pollMetricLarge"]');
+            for (let i = 0; i < radios.length; i++) radios[i].checked = (radios[i].value === m);
+
+            if (document.getElementById("inlinePollGraph")) POLL.render("inlinePollGraph", "inlinePollTooltip", 888, 140, false);
+            if (document.getElementById("largePollGraph")) POLL.render("largePollGraph", "largePollTooltip", 1050, 460, true);
+        },
+
+        toggleThirdParties(val) {
+            POLL.showThirdParties = val;
+            let cbs = document.querySelectorAll('#pollThirdPartyInline, #pollThirdPartyLarge');
+            for (let i = 0; i < cbs.length; i++) cbs[i].checked = val;
+
+            if (document.getElementById("inlinePollGraph")) POLL.render("inlinePollGraph", "inlinePollTooltip", 888, 140, false);
+            if (document.getElementById("largePollGraph")) POLL.render("largePollGraph", "largePollTooltip", 1050, 460, true);
+        },
+
+        injectInline() {
+            let gw = document.getElementById("game_window");
+            if (gw) {
+				gw.style.overflowX = "hidden";
+                gw.style.overflowY = "auto";
+            }
+
+            let h4s = gw ? gw.getElementsByTagName("h4") : [];
+            for (let i = 0; i < h4s.length; i++) {
+                let h4 = h4s[i];
+                if (h4.innerText.indexOf("Historical") !== -1) {
+                    let table = h4.nextElementSibling;
+                    if (table && table.tagName === "TABLE") {
+                        let container = document.createElement("div");
+                        container.style.cssText = "position:relative; width:100%; margin-top:20px; margin-bottom:20px;";
+                        container.innerHTML = `
+                            <h4 style="margin-top:20px; margin-bottom:10px; font-family:sans-serif;">Campaign Polling History</h4>
+                            <div style="text-align:center; margin-bottom:8px; font-family:sans-serif; font-size:13px; color:#333;">
+                                <label style="margin-right:15px; cursor:pointer; font-weight:bold;"><input type="radio" name="pollMetricInline" value="pv" ${POLL.metric === 'pv' ? 'checked' : ''} onchange="window.pollgraph.switchMetric('pv')"> Popular Vote %</label>
+                                <label style="margin-right:25px; cursor:pointer; font-weight:bold;"><input type="radio" name="pollMetricInline" value="ev" ${POLL.metric === 'ev' ? 'checked' : ''} onchange="window.pollgraph.switchMetric('ev')"> Electoral Votes</label>
+                                <label style="cursor:pointer; font-weight:normal; font-size:12px; color:#555;"><input type="checkbox" id="pollThirdPartyInline" ${POLL.showThirdParties ? 'checked' : ''} onchange="window.pollgraph.toggleThirdParties(this.checked)"> Show Third Parties</label>
+                            </div>
+                            <div style="position:relative;">
+                                <canvas id="inlinePollGraph" style="cursor:pointer; background:#fdfdfd; border:1px solid #ccc; border-radius:6px; width:100%; max-width:888px; height:140px; box-shadow:inset 0 1px 3px rgba(0,0,0,0.05);"></canvas>
+                                <div id="inlinePollTooltip" style="display:none; position:absolute; z-index:10; background:rgba(20,20,20,0.95); color:#fff; padding:10px; border-radius:6px; font-size:13px; font-family:sans-serif; pointer-events:none; box-shadow:0 4px 8px rgba(0,0,0,0.4); white-space:nowrap; left:0; top:0; transform:translate(0px, 0px); transition: transform 0.05s linear;"></div>
+                            </div>
+                            <div style="text-align:center; font-size:11px; color:#666; margin-top:5px; font-style:italic; user-select:none;">(Click graph to expand)</div>
+                        `;
+                        table.parentNode.insertBefore(container, table.nextSibling);
+
+                        POLL.render("inlinePollGraph", "inlinePollTooltip", 888, 140, false);
+                    }
+                }
+            }
+        },
+
+        render(canvasId, tooltipId, cssWidth, cssHeight, isLarge) {
+            let canvas = document.getElementById(canvasId);
+            let tooltip = document.getElementById(tooltipId);
+            if (!canvas) return;
+
+            let history = campaignTrail_temp.poll_history || [];
+            let hLen = history.length;
+            if (hLen === 0) return;
+
+            let mKey = POLL.metric;
+            let dpr = window.devicePixelRatio || 1;
+            canvas.width = cssWidth * dpr;
+            canvas.height = cssHeight * dpr;
+            let ctx = canvas.getContext('2d');
+            ctx.scale(dpr, dpr);
+
+            let minY = 9999, maxY = -9999;
+            let validCands = new Set();
+
+            let maxPvPerCand = {};
+            for (let i = 0; i < hLen; i++) {
+                for (let pk in history[i].data) {
+                    maxPvPerCand[pk] = Math.max(maxPvPerCand[pk] || 0, history[i].data[pk].pv);
+                }
+            }
+            let majorCands = Object.keys(maxPvPerCand).filter(pk => maxPvPerCand[pk] > 15.0);
+            if (majorCands.length < 2) {
+                majorCands = Object.keys(maxPvPerCand).sort((a,b) => maxPvPerCand[b] - maxPvPerCand[a]).slice(0, 2);
+            }
+
+            for (let i = 0; i < hLen; i++) {
+                let data = history[i].data;
+                for (let pk in data) {
+                    if (!POLL.showThirdParties && !majorCands.includes(pk)) continue;
+                    let val = data[pk];
+                    if ((mKey === 'pv' && val.pv >= 1.0) || (mKey === 'ev' && val.ev > 0)) validCands.add(pk);
+                }
+            }
+
+            if (validCands.size === 0) {
+                for (let i = 0; i < hLen; i++) {
+                    for (let pk in history[i].data) validCands.add(pk);
+                }
+            }
+
+            let candMeta = {};
+            validCands.forEach(pk => { candMeta[pk] = POLL.getCandMeta(pk); });
+
+            let turnCandsCache = new Array(hLen);
+            for (let i = 0; i < hLen; i++) {
+                let data = history[i].data;
+                let turnCands = [];
+                for (let pk in data) {
+                    if (!validCands.has(pk)) continue;
+                    let val = data[pk][mKey];
+                    if (val > maxY) maxY = val;
+                    if (val < minY) minY = val;
+                    turnCands.push({ pk, pv: data[pk].pv, ev: data[pk].ev });
+                }
+                turnCands.sort((a, b) => b[mKey] - a[mKey]);
+                turnCandsCache[i] = turnCands;
+            }
+
+            let range = Math.max(maxY - minY, 2);
+            let padding = range * 0.15;
+
+            minY = Math.max(0, minY - padding);
+            maxY += padding;
+            if (mKey === 'pv' && maxY > 100) maxY = 100;
+
+            let stepVal = mKey === 'pv'
+                ? (range <= 10 ? 2 : (range <= 30 ? 5 : 10))
+                : (range <= 20 ? 5 : (range <= 100 ? 25 : (range <= 300 ? 50 : 100)));
+
+            minY = Math.floor(minY / stepVal) * stepVal;
+            maxY = Math.ceil(maxY / stepVal) * stepVal;
+            if (minY === maxY) maxY += stepVal;
+
+            let padT = 20, padB = 25, padL = mKey === 'ev' ? 45 : 40, padR = isLarge ? 110 : 60;
+            let plotW = cssWidth - padL - padR, plotH = cssHeight - padT - padB;
+            let stepX = hLen > 1 ? plotW / (hLen - 1) : plotW;
+            let yRange = maxY - minY;
+
+            let suffix = mKey === 'pv' ? "%" : "";
+            let skipLabel = (hLen > 15 && !isLarge) ? Math.ceil(hLen / 8) : 1;
+            let pointRadius = isLarge ? 5 : 3.5;
+
+            function draw(hoverIndex) {
+                ctx.clearRect(0, 0, cssWidth, cssHeight);
+
+                ctx.fillStyle = "#333";
+                ctx.font = isLarge ? "14px Arial" : "11px Arial";
+                ctx.textAlign = "right";
+                ctx.textBaseline = "middle";
+                ctx.lineWidth = 1;
+
+                ctx.beginPath();
+                for (let i = minY; i <= maxY; i += stepVal) {
+                    let y = padT + plotH - ((i - minY) / yRange) * plotH;
+                    ctx.fillText(i + suffix, padL - 8, y);
+                    ctx.moveTo(padL, y); ctx.lineTo(cssWidth - padR, y);
+                }
+                ctx.strokeStyle = "#e8e8e8";
+                ctx.stroke();
+
+                ctx.fillStyle = "#555";
+                ctx.textAlign = "center";
+
+                ctx.beginPath();
+                for (let i = 0; i < hLen; i++) {
+                    let x = padL + i * stepX;
+                    ctx.moveTo(x, padT); ctx.lineTo(x, cssHeight - padB);
+                    if (i % skipLabel === 0 || i === hLen - 1) {
+                        ctx.fillText(history[i].label, x, cssHeight - padB + 14);
+                    }
+                }
+                ctx.strokeStyle = "#f0f0f0";
+                ctx.stroke();
+
+                if (hoverIndex !== -1) {
+                    let hx = padL + hoverIndex * stepX;
+                    ctx.fillStyle = "rgba(0,0,0,0.04)";
+                    ctx.fillRect(hx - stepX/2, padT, stepX, plotH);
+                    ctx.strokeStyle = "rgba(0,0,0,0.3)";
+                    ctx.lineWidth = 1;
+                    ctx.setLineDash([4, 4]);
+                    ctx.beginPath(); ctx.moveTo(hx, padT); ctx.lineTo(hx, cssHeight - padB); ctx.stroke();
+                    ctx.setLineDash([]);
+                }
+
+                validCands.forEach(pk => {
+                    let meta = candMeta[pk];
+                    ctx.beginPath();
+                    ctx.strokeStyle = meta.color;
+                    ctx.lineWidth = isLarge ? 4 : 2.5;
+                    ctx.lineJoin = "round";
+                    ctx.lineCap = "round";
+
+                    let hasStarted = false;
+                    for (let i = 0; i < hLen; i++) {
+                        let cData = history[i].data[pk];
+                        if (!cData) continue;
+                        let x = padL + i * stepX;
+                        let y = padT + plotH - ((cData[mKey] - minY) / yRange) * plotH;
+
+                        if (!hasStarted) { ctx.moveTo(x, y); hasStarted = true; }
+                        else ctx.lineTo(x, y);
+                    }
+
+                    ctx.shadowColor = "rgba(0,0,0,0.25)";
+                    ctx.shadowBlur = isLarge ? 5 : 3;
+                    ctx.shadowOffsetY = isLarge ? 2 : 1;
+                    ctx.stroke();
+                    ctx.shadowColor = "transparent";
+
+                    ctx.fillStyle = meta.color;
+                    for (let i = 0; i < hLen; i++) {
+                        let cData = history[i].data[pk];
+                        if (!cData) continue;
+                        let x = padL + i * stepX;
+                        let y = padT + plotH - ((cData[mKey] - minY) / yRange) * plotH;
+
+                        ctx.beginPath();
+                        ctx.arc(x, y, pointRadius + (i === hoverIndex ? 2 : 0), 0, 2 * Math.PI);
+                        ctx.fill();
+                        ctx.strokeStyle = "#fff";
+                        ctx.lineWidth = isLarge ? 1.5 : 1;
+                        ctx.stroke();
+
+                        if (i === hLen - 1) {
+                            let lblX = x + (isLarge ? 10 : 6);
+                            ctx.textAlign = "left";
+                            ctx.font = isLarge ? "bold 13px sans-serif" : "bold 11px sans-serif";
+                            ctx.lineWidth = isLarge ? 4 : 3;
+                            ctx.strokeStyle = "rgba(255,255,255,0.85)";
+                            ctx.strokeText(meta.name, lblX, y);
+                            ctx.fillText(meta.name, lblX, y);
+                        }
+                    }
+                });
+            }
+
+            let lastHoverIdx = -1;
+            let hoverFrame = null;
+            draw(-1);
+
+            canvas.onmousemove = function(e) {
+                let rect = canvas.getBoundingClientRect();
+                let scaleX = canvas.width / rect.width;
+                let mouseX = (e.clientX - rect.left) * scaleX / dpr;
+                let mouseY = (e.clientY - rect.top) * scaleX / dpr;
+
+                let hoverIdx = Math.round((mouseX - padL) / stepX);
+                if (hoverIdx < 0) hoverIdx = 0;
+                else if (hoverIdx >= hLen) hoverIdx = hLen - 1;
+
+                if (hoverIdx !== lastHoverIdx) {
+                    lastHoverIdx = hoverIdx;
+                    if (hoverFrame) cancelAnimationFrame(hoverFrame);
+
+                    hoverFrame = requestAnimationFrame(() => {
+                        draw(hoverIdx);
+                        if (tooltip) {
+                            let pt = history[hoverIdx];
+                            let html = `<strong style="font-size:1.15em; border-bottom:1px solid rgba(255,255,255,0.2); padding-bottom:4px; display:block; margin-bottom:6px;">${pt.label}</strong>`;
+
+                            let turnCands = turnCandsCache[hoverIdx];
+                            for (let i = 0; i < turnCands.length; i++) {
+                                let p = turnCands[i];
+                                let meta = candMeta[p.pk];
+                                let mainText = mKey === 'pv' ? p.pv.toFixed(1) + "%" : p.ev + " EV";
+                                let subText = mKey === 'pv' ? p.ev + " EV" : p.pv.toFixed(1) + "%";
+                                html += `<div style="margin:3px 0; display:flex; align-items:center;">
+                                    <span style="color:${meta.color}; font-size:1.4em; line-height:0.8; margin-right:6px;">■</span>
+                                    <b style="flex-grow:1; margin-right:12px;">${meta.name}</b>
+                                    <span>${mainText} <span style="color:#aaa; font-size:0.85em;">(${subText})</span></span>
+                                </div>`;
+                            }
+                            tooltip.innerHTML = html;
+                            tooltip.style.display = "block";
+                        }
+                    });
+                }
+
+                if (tooltip && tooltip.style.display === "block") {
+                    let actualMouseX = e.clientX - rect.left;
+                    let actualMouseY = e.clientY - rect.top;
+
+                    let ttX = actualMouseX + 15;
+                    let ttY = actualMouseY + 15;
+
+                    if (ttX + tooltip.offsetWidth > rect.width) ttX = actualMouseX - tooltip.offsetWidth - 15;
+                    if (ttY + tooltip.offsetHeight > rect.height) ttY = actualMouseY - tooltip.offsetHeight - 15;
+
+                    tooltip.style.transform = `translate(${ttX}px, ${ttY}px)`;
+                }
+            };
+
+            canvas.onmouseleave = function() {
+                if (lastHoverIdx !== -1) {
+                    lastHoverIdx = -1;
+                    if (hoverFrame) cancelAnimationFrame(hoverFrame);
+                    hoverFrame = requestAnimationFrame(() => draw(-1));
+                    if (tooltip) tooltip.style.display = "none";
+                }
+            };
+
+            if (!isLarge) canvas.onclick = POLL.openLargeModal;
+        },
+
+        openLargeModal() {
+            if (document.getElementById("graphModal")) return;
+            let overlay = document.createElement("div");
+            overlay.id = "graphModal";
+            overlay.style.cssText = "position:fixed; top:0; left:0; width:100%; height:100%; background-color:rgba(0,0,0,0.85); z-index:9999; display:flex; justify-content:center; align-items:center; opacity:0; transition:opacity 0.2s;";
+
+            let container = document.createElement("div");
+            container.style.cssText = "position:relative; width:95%; max-width:1100px; background-color:#fcfcfc; padding:25px; border-radius:10px; box-shadow:0 10px 40px rgba(0,0,0,0.6); transform:scale(0.95); transition:transform 0.2s cubic-bezier(0.175, 0.885, 0.32, 1.275);";
+
+            let closeBtn = document.createElement("button");
+            closeBtn.innerHTML = "&times;";
+            closeBtn.style.cssText = "position:absolute; top:12px; right:15px; cursor:pointer; width:30px; height:30px; background:#e74c3c; color:#fff; border:none; border-radius:50%; font-size:20px; font-weight:bold; line-height:30px; padding:0; text-align:center; box-shadow:0 2px 5px rgba(0,0,0,0.2);";
+            closeBtn.onclick = () => {
+                overlay.style.opacity = "0";
+                container.style.transform = "scale(0.95)";
+                setTimeout(() => document.body.removeChild(overlay), 200);
+            };
+
+            container.innerHTML = `
+                <h2 style="margin:0 0 15px 0; color:#222; border-bottom:2px solid #ddd; padding-bottom:10px; font-family:sans-serif;">Campaign Polling History</h2>
+                <div style="text-align:center; margin-bottom:15px; font-family:sans-serif; font-size:15px; color:#333;">
+                    <label style="margin-right:25px; cursor:pointer; font-weight:bold;"><input type="radio" name="pollMetricLarge" value="pv" ${POLL.metric === 'pv' ? 'checked' : ''} onchange="window.pollgraph.switchMetric('pv')"> Popular Vote %</label>
+                    <label style="margin-right:35px; cursor:pointer; font-weight:bold;"><input type="radio" name="pollMetricLarge" value="ev" ${POLL.metric === 'ev' ? 'checked' : ''} onchange="window.pollgraph.switchMetric('ev')"> Electoral Votes</label>
+                    <label style="cursor:pointer; font-weight:normal; font-size:14px; color:#555;"><input type="checkbox" id="pollThirdPartyLarge" ${POLL.showThirdParties ? 'checked' : ''} onchange="window.pollgraph.toggleThirdParties(this.checked)"> Show Third Parties</label>
+                </div>
+                <div style="position:relative; width:100%;">
+                    <canvas id="largePollGraph" style="width:100%; max-width:1050px; height:460px; display:block; margin:0 auto; cursor:crosshair; background:#fff; border-radius:8px; border:1px solid #ddd;"></canvas>
+                    <div id="largePollTooltip" style="display:none; position:absolute; background:rgba(20,20,20,0.95); color:#fff; padding:12px; border-radius:8px; font-size:15px; font-family:sans-serif; pointer-events:none; box-shadow:0 5px 15px rgba(0,0,0,0.5); white-space:nowrap; left:0; top:0; transform:translate(0px, 0px); transition: transform 0.05s linear; z-index:100;"></div>
+                </div>
+            `;
+
+            container.appendChild(closeBtn);
+            overlay.appendChild(container);
+            document.body.appendChild(overlay);
+
+            requestAnimationFrame(() => {
+                overlay.style.opacity = "1";
+                container.style.transform = "scale(1)";
+            });
+
+            setTimeout(() => POLL.render("largePollGraph", "largePollTooltip", 1050, 460, true), 50);
+
+            overlay.onclick = (e) => { if (e.target === overlay) closeBtn.click(); };
+        }
+    };
+
+    POLL.init();
+})();
+campaignTrail_temp.achievements = {
+
+  "New York's New Millenium" : {
+      "image" : "img url",
+      "description" : "Win with over 60% as Mamdani",
+      "cannotBeCheated" : true
+  },
+  "New Socialist Bastion" : {
+      "image" : "img url",
+      "description" : "Win with over 50% as Mamdani",
+      "cannotBeCheated" : true
+  },
+  "Rocky Start" : {
+      "image" : "img url",
+      "description" : "Win with under 50% as Mamdani",
+      "cannotBeCheated" : true
+  },
+  "Ugandan loser" : {
+     "image" : "img_url",
+     "description" : "As Mamdani, lose",
+     "cannotBeCheated" : true
+  },
+  "MAGA Communism" : {
+     "image" : "img_url",
+     "description" : "As Mamdani, never attack Trump",
+     "cannotBeCheated" : true
+  },
+  "Illegal Governor" : {
+     "image" : "img_url",
+     "description" : "As Mamdani, never respond to attacks on your heritage",
+     "cannotBeCheated" : true
+  },
+  "Eugene Debs or Gus Hall?" : {
+     "image" : "img_url",
+     "description" : "Win the Mayoral race despite fully endorsing Socialism as Mamdani",
+     "cannotBeCheated" : true
+  },
+  "Staten Island State of Mind" : {
+     "image" : "img_url",
+     "description" : "As Mamdani, win Staten Island",
+     "cannotBeCheated" : true
+  },
+  "New York's comeback kid" : {
+     "image" : "img_url",
+     "description" : "Win the Mayoral election as Cuomo",
+     "cannotBeCheated" : true
+  },
+  "Failure of the legacy" : {
+     "image" : "img_url",
+     "description" : "Lose with under 40% as Cuomo",
+     "cannotBeCheated" : true
+  },
+  "Successful Aggitator" : {
+     "image" : "img_url",
+     "description" : "As Cuomo, win while attacking Mamdani at every opportunity",
+     "cannotBeCheated" : true
+  },
+  "New York's Second Trump" : {
+     "image" : "img_url",
+     "description" : "As Cuomo, win while never commenting on your allegations",
+     "cannotBeCheated" : true
+  },
+  "Brooklyn Switch" : {
+     "image" : "img_url",
+     "description" : "As Cuomo, win Brooklyn",
+     "cannotBeCheated" : true
+  },
+  "The Bullet that never rests" : {
+     "image" : "img_url",
+     "description" : "As Sliwa, mention your shooting at every possible chance",
+     "cannotBeCheated" : true
+  },
+  "The Spirit of Marchi" : {
+     "image" : "img_url",
+     "description" : "As Sliwa, keep Republicans in 2nd place despite a third party challanger",
+     "cannotBeCheated" : true
+  },
+  "The Spirit of Giuliani" : {
+     "image" : "img_url",
+     "description" : "As Sliwa, pull the comeback of the century",
+     "cannotBeCheated" : true
+  },
+  "RINO Sliwa" : {
+     "image" : "img_url",
+     "description" : "As Sliwa, reject Trump and MAGA at every turn",
+     "cannotBeCheated" : true
+  },
+  "Red Bronx" : {
+     "image" : "img_url",
+     "description" : "As Sliwa, win the bronx",
+     "cannotBeCheated" : true
+  },
+  "Minor Candidate" : {
+     "image" : "img_url",
+     "description" : "As Sliwa, get under 5%",
+     "cannotBeCheated" : true
+  }
+}
